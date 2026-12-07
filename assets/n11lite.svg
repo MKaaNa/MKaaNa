@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="196" viewBox="0 0 580 196">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0f1a33"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#f97316" stop-opacity=".35"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="580" height="196" rx="16"/></clipPath>
+<style>.m{font-family:'JetBrains Mono',Consolas,monospace}.s{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+@keyframes b{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,20px)}}.o{animation:b 10s ease-in-out infinite}
+@keyframes sh{0%{transform:translateX(-200px)}60%,100%{transform:translateX(800px)}}.sh{animation:sh 5s ease-in-out infinite}</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="580" height="196" fill="url(#g)"/>
+<circle class="o" cx="520" cy="30" r="170" fill="url(#o)"/>
+<rect class="sh" x="0" y="0" width="90" height="196" fill="#fff" opacity=".03" transform="skewX(-20)"/>
+<rect x="0" y="0" width="5" height="196" fill="#f97316"/>
+<text x="28" y="50" class="s" font-size="26">🛒</text>
+<text x="66" y="50" class="s" font-size="23" font-weight="700" fill="#f0f6fc">N11Lite Marketplace</text>
+<text x="552" y="46" text-anchor="end" class="m" font-size="18" fill="#f97316">↗</text>
+<text x="28" y="90" class="s" font-size="15" fill="#c9d1d9">Full-stack marketplace with iyzico payments</text>
+<text x="28" y="114" class="s" font-size="15" fill="#8b949e">Flyway migrations · CI/CD with GitHub Actions</text>
+<rect x="28" y="146" width="126" height="26" rx="7" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-opacity="0.45"/><text x="91" y="163" text-anchor="middle" class="m" font-size="12" fill="#f97316">Spring Boot 3</text><rect x="162" y="146" width="62" height="26" rx="7" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-opacity="0.45"/><text x="193" y="163" text-anchor="middle" class="m" font-size="12" fill="#f97316">React</text><rect x="232" y="146" width="70" height="26" rx="7" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-opacity="0.45"/><text x="267" y="163" text-anchor="middle" class="m" font-size="12" fill="#f97316">iyzico</text><rect x="310" y="146" width="70" height="26" rx="7" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-opacity="0.45"/><text x="345" y="163" text-anchor="middle" class="m" font-size="12" fill="#f97316">Flyway</text>
+</g>
+<rect x=".5" y=".5" width="579" height="195" rx="16" fill="none" stroke="#26324d"/>
+</svg>

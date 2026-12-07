@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.55" stop-color="#0a1224"/>
+      <stop offset="1" stop-color="#0d1b3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#9ecbff"/>
+      <stop offset="1" stop-color="#6ea8fe"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb3"><stop offset="0" stop-color="#6db33f" stop-opacity="0.22"/><stop offset="1" stop-color="#6db33f" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f2a44" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridmask"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="420" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+      .sans{font-family:'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif}
+      @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,30px)}}
+      @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-70px,-20px)}}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes line{0%{opacity:0}100%{opacity:1}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      @keyframes scan{0%{transform:translateX(-300px)}100%{transform:translateX(1300px)}}
+      .o1{animation:drift1 14s ease-in-out infinite}
+      .o2{animation:drift2 18s ease-in-out infinite}
+      .r1{opacity:0;animation:rise .9s ease-out .1s forwards}
+      .r2{opacity:0;animation:rise .9s ease-out .35s forwards}
+      .r3{opacity:0;animation:rise .9s ease-out .6s forwards}
+      .r4{opacity:0;animation:rise .9s ease-out .85s forwards}
+      .l{opacity:0;animation:line .25s ease-out forwards}
+      .l1{animation-delay:1.2s}.l2{animation-delay:1.5s}.l3{animation-delay:1.8s}.l4{animation-delay:2.1s}
+      .l5{animation-delay:2.4s}.l6{animation-delay:2.7s}.l7{animation-delay:3.0s}.l8{animation-delay:3.3s}
+      .l9{animation-delay:3.6s}.l10{animation-delay:3.9s}
+      .cur{animation:blink 1s step-end infinite}
+      .dot{animation:pulse 2s ease-in-out infinite}
+      .scan{animation:scan 6s linear infinite}
+      .k{fill:#ff7b72}.t{fill:#79c0ff}.f{fill:#d2a8ff}.s{fill:#a5d6ff}.a{fill:#ffa657}.c{fill:#8b949e}.p{fill:#c9d1d9}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)" mask="url(#gridmask)" opacity="0.55"/>
+    <circle class="o1" cx="180" cy="80" r="260" fill="url(#orb1)"/>
+    <circle class="o2" cx="1050" cy="360" r="300" fill="url(#orb2)"/>
+    <circle class="o1" cx="760" cy="60" r="200" fill="url(#orb3)"/>
+    <rect class="scan" x="0" y="0" width="160" height="420" fill="#ffffff" opacity="0.025"/>
+
+    <!-- left: identity -->
+    <g class="r1">
+      <rect x="70" y="86" width="196" height="30" rx="15" fill="#0f1f3d" stroke="#2b4a80"/>
+      <circle class="dot" cx="90" cy="101" r="5" fill="#3fb950"/>
+      <text x="104" y="106" class="mono" font-size="13" fill="#9ecbff">Ankara · Türkiye</text>
+    </g>
+    <text x="68" y="182" class="sans r2" font-size="64" font-weight="800" fill="url(#name)" letter-spacing="-1">Kaan Altın</text>
+    <g class="r3">
+      <text x="70" y="226" class="sans" font-size="26" font-weight="600" fill="#e6edf3">Java Backend Developer</text>
+      <rect x="70" y="242" width="120" height="4" rx="2" fill="url(#accent)"/>
+    </g>
+    <g class="r4">
+      <text x="70" y="286" class="sans" font-size="17" fill="#8b949e">Secure microservices · FinTech · Spring ecosystem</text>
+      <g class="mono" font-size="13">
+        <rect x="70" y="312" width="104" height="30" rx="8" fill="#13233f" stroke="#264a7a"/>
+        <text x="122" y="332" text-anchor="middle" fill="#79c0ff">Ziraat Tekn.</text>
+        <rect x="184" y="312" width="64" height="30" rx="8" fill="#13233f" stroke="#264a7a"/>
+        <text x="216" y="332" text-anchor="middle" fill="#79c0ff">STM</text>
+        <rect x="258" y="312" width="94" height="30" rx="8" fill="#13233f" stroke="#264a7a"/>
+        <text x="305" y="332" text-anchor="middle" fill="#79c0ff">FDN Soft</text>
+        <rect x="362" y="312" width="104" height="30" rx="8" fill="#13233f" stroke="#264a7a"/>
+        <text x="414" y="332" text-anchor="middle" fill="#79c0ff">20+ months</text>
+      </g>
+    </g>
+
+    <!-- right: code window -->
+    <g transform="translate(640,58)">
+      <rect width="500" height="304" rx="14" fill="#0b1020" fill-opacity="0.92" stroke="#26324d"/>
+      <rect width="500" height="38" rx="14" fill="#111933"/>
+      <rect y="24" width="500" height="14" fill="#111933"/>
+      <circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+      <circle cx="42" cy="19" r="6" fill="#febc2e"/>
+      <circle cx="62" cy="19" r="6" fill="#28c840"/>
+      <text x="250" y="24" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">PaymentController.java</text>
+
+      <g class="mono" font-size="14">
+        <text x="24" y="72" class="l l1"><tspan class="a">@RestController</tspan></text>
+        <text x="24" y="96" class="l l2"><tspan class="a">@RequestMapping</tspan><tspan class="p">(</tspan><tspan class="s">"/api/payments"</tspan><tspan class="p">)</tspan></text>
+        <text x="24" y="120" class="l l3"><tspan class="k">public class </tspan><tspan class="t">PaymentController</tspan><tspan class="p"> {</tspan></text>
+        <text x="44" y="152" class="l l4"><tspan class="a">@PostMapping</tspan></text>
+        <text x="44" y="176" class="l l5"><tspan class="a">@PreAuthorize</tspan><tspan class="p">(</tspan><tspan class="s">"hasRole('USER')"</tspan><tspan class="p">)</tspan></text>
+        <text x="44" y="200" class="l l6"><tspan class="k">public </tspan><tspan class="t">ResponseEntity</tspan><tspan class="p">&lt;</tspan><tspan class="t">Receipt</tspan><tspan class="p">&gt; </tspan><tspan class="f">pay</tspan><tspan class="p">(</tspan></text>
+        <text x="64" y="224" class="l l7"><tspan class="a">@Valid @RequestBody </tspan><tspan class="t">PaymentRequest</tspan><tspan class="p"> req) {</tspan></text>
+        <text x="64" y="248" class="l l8"><tspan class="k">return </tspan><tspan class="t">ResponseEntity</tspan><tspan class="p">.</tspan><tspan class="f">ok</tspan><tspan class="p">(service.</tspan><tspan class="f">process</tspan><tspan class="p">(req));</tspan></text>
+        <text x="44" y="272" class="l l9"><tspan class="p">}</tspan></text>
+        <text x="24" y="292" class="l l10"><tspan class="p">}</tspan><tspan class="cur" fill="#79c0ff"> ▍</tspan></text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="18" fill="none" stroke="#1f2a44"/>
+</svg>
