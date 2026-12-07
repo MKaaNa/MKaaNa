@@ -10,7 +10,7 @@
 .ring{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
 </style>
 </defs>
-<g class="c" style="animation-delay:0.2s" transform="translate(0,0)">
+<g transform="translate(0,0)"><g class="c" style="animation-delay:0.2s">
 <rect x="1" y="1" width="390" height="246" rx="16" fill="url(#cg)" stroke="#26324d"/>
 <rect x="1" y="1" width="390" height="4" rx="2" fill="#3b82f6"/>
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
@@ -21,8 +21,8 @@
 <text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">and validated REST endpoints</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
 <text x="28" y="204" class="m" font-size="12.5" fill="#3b82f6">Spring Security · JWT · RBAC</text>
-</g>
-<g class="c" style="animation-delay:0.45s" transform="translate(404,0)">
+</g></g>
+<g transform="translate(404,0)"><g class="c" style="animation-delay:0.45s">
 <rect x="1" y="1" width="390" height="246" rx="16" fill="url(#cg)" stroke="#26324d"/>
 <rect x="1" y="1" width="390" height="4" rx="2" fill="#22d3ee"/>
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
@@ -33,8 +33,8 @@
 <text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">routing and service-to-service auth</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
 <text x="28" y="204" class="m" font-size="12.5" fill="#22d3ee">Spring Cloud Gateway · Docker</text>
-</g>
-<g class="c" style="animation-delay:0.7s" transform="translate(808,0)">
+</g></g>
+<g transform="translate(808,0)"><g class="c" style="animation-delay:0.7s">
 <rect x="1" y="1" width="390" height="246" rx="16" fill="url(#cg)" stroke="#26324d"/>
 <rect x="1" y="1" width="390" height="4" rx="2" fill="#22c55e"/>
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#22c55e" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
@@ -45,5 +45,5 @@
 <text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">transactional consistency under load</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
 <text x="28" y="204" class="m" font-size="12.5" fill="#22c55e">iyzico · Stripe · PostgreSQL</text>
-</g>
+</g></g>
 </svg>
