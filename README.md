@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Kaan Altın — Java Backend Developer" />
+  <img src="./assets/header.svg?v=2" width="100%" alt="Kaan Altın — Full Stack Developer" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/expertise.svg" width="100%" alt="Secure APIs · Microservices · FinTech" />
+  <img src="./assets/skills.svg" width="100%" alt="Backend · Frontend · Data" />
 </p>
 
 <br/>

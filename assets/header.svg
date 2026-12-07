@@ -69,11 +69,11 @@
     </g>
     <text x="68" y="182" class="sans r2" font-size="64" font-weight="800" fill="url(#name)" letter-spacing="-1">Kaan Altın</text>
     <g class="r3">
-      <text x="70" y="226" class="sans" font-size="26" font-weight="600" fill="#e6edf3">Java Backend Developer</text>
+      <text x="70" y="226" class="sans" font-size="26" font-weight="600" fill="#e6edf3">Full Stack Developer</text>
       <rect x="70" y="242" width="120" height="4" rx="2" fill="url(#accent)"/>
     </g>
     <g class="r4">
-      <text x="70" y="286" class="sans" font-size="17" fill="#8b949e">Secure microservices · FinTech · Spring ecosystem</text>
+      <text x="70" y="286" class="sans" font-size="17" fill="#8b949e">Java · Spring Boot · Angular · React</text>
       <g class="mono" font-size="13">
         <rect x="70" y="312" width="104" height="30" rx="8" fill="#13233f" stroke="#264a7a"/>
         <text x="122" y="332" text-anchor="middle" fill="#79c0ff">Ziraat Tekn.</text>

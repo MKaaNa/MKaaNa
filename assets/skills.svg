@@ -16,11 +16,11 @@
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
 <circle cx="56" cy="62" r="18" fill="#3b82f6" fill-opacity=".14"/>
 <text x="56" y="69" text-anchor="middle" class="m" font-size="17" font-weight="700" fill="#3b82f6">{ }</text>
-<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">Secure APIs</text>
-<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">JWT authentication, role-based access</text>
-<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">and validated REST endpoints</text>
+<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">Backend</text>
+<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">REST APIs with Spring Boot,</text>
+<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">JWT auth and role-based access</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
-<text x="28" y="204" class="m" font-size="12.5" fill="#3b82f6">Spring Security · JWT · RBAC</text>
+<text x="28" y="204" class="m" font-size="12.5" fill="#3b82f6">Spring Boot · Spring Security · JWT</text>
 </g></g>
 <g transform="translate(404,0)"><g class="c" style="animation-delay:0.45s">
 <rect x="1" y="1" width="390" height="246" rx="16" fill="url(#cg)" stroke="#26324d"/>
@@ -28,11 +28,11 @@
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
 <circle cx="56" cy="62" r="18" fill="#22d3ee" fill-opacity=".14"/>
 <text x="56" y="69" text-anchor="middle" class="m" font-size="17" font-weight="700" fill="#22d3ee">&lt;/&gt;</text>
-<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">Microservices</text>
-<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">Central API gateway, multi-tenant</text>
-<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">routing and service-to-service auth</text>
+<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">Frontend</text>
+<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">Angular and React interfaces</text>
+<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">connected to REST services</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
-<text x="28" y="204" class="m" font-size="12.5" fill="#22d3ee">Spring Cloud Gateway · Docker</text>
+<text x="28" y="204" class="m" font-size="12.5" fill="#22d3ee">Angular · React · TypeScript</text>
 </g></g>
 <g transform="translate(808,0)"><g class="c" style="animation-delay:0.7s">
 <rect x="1" y="1" width="390" height="246" rx="16" fill="url(#cg)" stroke="#26324d"/>
@@ -40,10 +40,10 @@
 <circle class="ring" cx="56" cy="62" r="26" fill="none" stroke="#22c55e" stroke-width="2" stroke-dasharray="10 7" stroke-opacity=".7"/>
 <circle cx="56" cy="62" r="18" fill="#22c55e" fill-opacity=".14"/>
 <text x="56" y="69" text-anchor="middle" class="m" font-size="17" font-weight="700" fill="#22c55e">₺</text>
-<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">FinTech</text>
-<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">Payment flows, invoices and</text>
-<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">transactional consistency under load</text>
+<text x="98" y="70" class="s" font-size="21" font-weight="700" fill="#f0f6fc">Data &amp; Payments</text>
+<text x="28" y="122" class="s" font-size="14.5" fill="#c9d1d9">Relational data models and</text>
+<text x="28" y="146" class="s" font-size="14.5" fill="#8b949e">payment integrations</text>
 <line x1="28" y1="172" x2="362" y2="172" stroke="#1f2a44"/>
-<text x="28" y="204" class="m" font-size="12.5" fill="#22c55e">iyzico · Stripe · PostgreSQL</text>
+<text x="28" y="204" class="m" font-size="12.5" fill="#22c55e">PostgreSQL · MySQL · iyzico</text>
 </g></g>
 </svg>
