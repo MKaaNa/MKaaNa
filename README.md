@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://mkaana.github.io"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=googlechrome&logoColor=79c0ff" /></a>
-  <a href="https://linkedin.com/in/mkaana"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=79c0ff" /></a>
-  <a href="https://medium.com/@mkaanaltin"><img src="https://img.shields.io/badge/Medium-0b1020?style=for-the-badge&logo=medium&logoColor=79c0ff" /></a>
+  <a href="https://mkaana.github.io"><img src="./assets/btn-portfolio.svg" /></a>
+  <a href="https://linkedin.com/in/mkaana"><img src="./assets/btn-linkedin.svg" /></a>
+  <a href="https://medium.com/@mkaanaltin"><img src="./assets/btn-medium.svg" /></a>
 </p>
 
 <br/>
