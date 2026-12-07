@@ -1,97 +1,108 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kaan%20Altin&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Java%20Backend%20Developer&descSize=18&descAlignY=52&descColor=ccc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:161b22&height=200&section=header&text=Kaan%20Altin&fontSize=48&fontColor=ffffff&animation=fadeIn&stroke=58a6ff&strokeWidth=1" width="100%" />
 </p>
+
+<h3 align="center">Java Backend Developer | Başarı Mobile, Ankara</h3>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=520&lines=Building+secure+microservices+%26+FinTech+systems;Spring+Boot+%7C+Spring+Security+%7C+REST+APIs;20%2B+months+%40+Ziraat+Teknoloji%2C+STM%2C+FDN+Soft" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&random=false&width=550&height=60&lines=Building+secure+microservices+%26+FinTech+systems;Spring+Boot+%7C+Spring+Security+%7C+Microservices+%7C+REST+APIs" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://mkaana.github.io">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mkaana.github.io-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  &#8287;
-  <a href="https://linkedin.com/in/mkaana">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mkaana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &#8287;
-  <a href="https://medium.com/@mkaanaltin">
-    <img alt="Medium" src="https://img.shields.io/badge/Medium-mkaanaltin-000?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
+  <a href="https://mkaana.github.io"><img src="https://img.shields.io/badge/Portfolio-mkaana.github.io-58a6ff?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/mkaana"><img src="https://img.shields.io/badge/LinkedIn-mkaana-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://medium.com/@mkaanaltin"><img src="https://img.shields.io/badge/Medium-mkaanaltin-000?style=flat-square&logo=medium&logoColor=white" /></a>
 </p>
 
-<br/>
+---
 
-<details open>
-  <summary><h2>🛠️ Languages and Tools</h2></summary>
-  <br/>
-  <p align="center">
-    <a href="#"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"></a>
-    <a href="#"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white"></a>
-    <a href="#"><img alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F.svg?style=for-the-badge&logo=springsecurity&logoColor=white"></a>
-    <a href="#"><img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C.svg?style=for-the-badge&logo=hibernate&logoColor=white"></a>
-    <a href="#"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white"></a>
-    <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"></a>
-    <a href="#"><img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge&logo=redis&logoColor=white"></a>
-    <a href="#"><img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600.svg?style=for-the-badge&logo=rabbitmq&logoColor=white"></a>
-    <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"></a>
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white"></a>
-    <a href="#"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white"></a>
-    <a href="#"><img alt="React" src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black"></a>
-    <a href="#"><img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"></a>
-    <a href="#"><img alt="JWT" src="https://img.shields.io/badge/JWT-000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white"></a>
-    <a href="#"><img alt="Swagger" src="https://img.shields.io/badge/Swagger-85EA2D.svg?style=for-the-badge&logo=swagger&logoColor=black"></a>
-    <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black"></a>
-  </p>
-</details>
+### 🧰 Tech Stack
 
-<details open>
-  <summary><h2>🚀 My Projects</h2></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/MKaaNa/n11lite-marketplace"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=MKaaNa&repo=n11lite-marketplace&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&icon_color=6C63FF&show_icons=true&description=Full-stack+marketplace+with+iyzico+payments,+Flyway,+CI/CD" alt="n11lite-marketplace"></a>
-    <a href="https://github.com/MKaaNa/OtelRezervasyon"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=MKaaNa&repo=OtelRezervasyon&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&icon_color=6C63FF&show_icons=true&description=Hotel+booking+with+JWT+auth,+role-based+access,+unit+tested" alt="OtelRezervasyon"></a>
-    <a href="https://github.com/MKaaNa/fullstack-bank-app"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=MKaaNa&repo=fullstack-bank-app&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&icon_color=6C63FF&show_icons=true&description=Banking+app+with+transactional+consistency+%26+row-level+locking" alt="fullstack-bank-app"></a>
-    <a href="https://github.com/MKaaNa/hotel-reservation-frontend"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=MKaaNa&repo=hotel-reservation-frontend&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&icon_color=6C63FF&show_icons=true&description=Angular+frontend+for+hotel+reservation+system" alt="hotel-reservation-frontend"></a>
-  </p>
+<p align="left">
 
-  <a href="https://github.com/MKaaNa?tab=repositories&sort=stargazers">
-    <img alt="All Repositories" src="https://img.shields.io/badge/-All%20Repos-1c1c2e?style=for-the-badge&logoColor=white&logo=github" />
-  </a>
-</details>
+**Backend**
 
-<details open>
-  <summary><h2>📊 Stats and Activity</h2></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/MKaaNa">
-      <img src="https://github-readme-stats.vercel.app/api?username=MKaaNa&show_icons=true&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&icon_color=6C63FF&text_color=c9d1d9&count_private=true&rank_icon=github" height="190" alt="stats" />
-    </a>
-    <a href="https://github.com/MKaaNa">
-      <img src="https://streak-stats.demolab.com?user=MKaaNa&theme=react&hide_border=true&background=1c1c2e&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" height="190" alt="streak" />
-    </a>
-  </p>
-  <p align="center">
-    <a href="https://github.com/MKaaNa">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MKaaNa&layout=compact&theme=react&bg_color=1c1c2e&title_color=6C63FF&hide_border=true&text_color=c9d1d9&langs_count=8" height="170" alt="top langs" />
-    </a>
-  </p>
-</details>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000?style=flat&logo=jsonwebtokens&logoColor=white)
 
-<details open>
-  <summary><h2>🐍 Contribution Graph</h2></summary>
-  <br/>
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake.svg" />
-      <img alt="snake eating contributions" src="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake.svg" />
-    </picture>
-  </p>
-</details>
+**Data & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+
+**Frontend & DevOps**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+
+</p>
+
+---
+
+### 🚀 Projects
+
+| | Project | Description | Tech |
+|---|---------|-------------|------|
+| 🛒 | **[N11Lite Marketplace](https://github.com/MKaaNa/n11lite-marketplace)** | Full-stack marketplace with iyzico payments, Flyway migrations & CI/CD | Spring Boot 3, React, GitHub Actions |
+| 🏨 | **[Hotel Reservation](https://github.com/MKaaNa/OtelRezervasyon)** | Hotel booking with JWT auth, role-based access & unit tests | Spring Boot, Angular, Spring Security |
+| 🏦 | **[Banking App](https://github.com/MKaaNa/fullstack-bank-app)** | Transactional consistency with row-level locking | React, Express.js, JWT |
+| 🎯 | **[Hotel Frontend](https://github.com/MKaaNa/hotel-reservation-frontend)** | Angular SPA for hotel reservation system | Angular, TypeScript |
+
+---
+
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MKaaNa&show_icons=true&theme=github_dark&hide_border=true&count_private=true&rank_icon=github" />
+    <img src="https://github-readme-stats.vercel.app/api?username=MKaaNa&show_icons=true&hide_border=true&count_private=true&rank_icon=github" height="180" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MKaaNa&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=MKaaNa&hide_border=true" height="180" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MKaaNa&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MKaaNa&layout=compact&hide_border=true&langs_count=8" height="160" />
+  </picture>
+</p>
+
+---
+
+### 🐍 Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake.svg" />
+    <img alt="snake eating contributions" src="https://raw.githubusercontent.com/MKaaNa/MKaaNa/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MKaaNa&style=flat-square&color=58a6ff" alt="profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=100&section=footer" width="100%" />
 </p>
