@@ -10,12 +10,24 @@
 
 <br/>
 
+<p align="center">
+  <img src="./assets/focus.svg" width="100%" alt="Secure APIs · Microservices · FinTech" />
+</p>
+
+<br/>
+
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,redis,rabbitmq,docker&theme=dark&perline=8" />
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=git,githubactions,linux,postman,maven,react,angular,ts&theme=dark&perline=8" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Experience timeline" />
 </p>
 
 <br/>
