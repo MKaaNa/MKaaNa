@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/focus.svg?v=2" width="100%" alt="Secure APIs · Microservices · FinTech" />
+  <img src="./assets/expertise.svg" width="100%" alt="Secure APIs · Microservices · FinTech" />
 </p>
 
 <br/>
